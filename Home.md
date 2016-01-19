@@ -1,3 +1,1 @@
-# 我的观点
-
-[[python class VS java class]]
+[[Python class VS Java class]]
