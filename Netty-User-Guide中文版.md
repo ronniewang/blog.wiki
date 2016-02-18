@@ -1,12 +1,8 @@
-### 3rd-party translations
+## 前言
 
-* [Simplified Chinese](http://ifeve.com/netty5-user-guide/)
+### 一些问题
 
-## Preface
-
-### The Problem
-
-Nowadays we use general purpose applications or libraries to communicate with each other. For example, we often use an HTTP client library to retrieve information from a web server and to invoke a remote procedure call via web services.
+如今我们使用通用的应用或者类库与其他系统进行交流。比如，使用HTTP客户端类库获取web server的信息，或者通过web service进行远程调用。
 
 However, a general purpose protocol or its implementation sometimes does not scale very well. It is like we don't use a general purpose HTTP server to exchange huge files, e-mail messages, and near-realtime messages such as financial information and multiplayer game data. What's required is a highly optimized protocol implementation which is dedicated to a special purpose. For example, you might want to implement an HTTP server which is optimized for AJAX-based chat application, media streaming, or large file transfer. You could even want to design and implement a whole new protocol which is precisely tailored to your need.
 
