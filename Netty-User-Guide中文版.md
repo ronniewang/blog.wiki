@@ -6,13 +6,13 @@
 
 然而，通过协议不能满足所有场景。就像使用HTTP协议无法传送大文件，发送e-mail，还有类似财务信息，多人游戏数据等准实时消息。这都需要一个针对的定目标实现的高性能协议。例如，你可能想要实现一个HTTP服务器，它针对ajax聊天应用，流媒体或者大文件传输进行了优化。或者你可能想实现一个你需要的，全新的定制的协议。
 
-Another inevitable case is when you have to deal with a legacy proprietary protocol to ensure the interoperability with an old system. What matters in this case is how quickly we can implement that protocol while not sacrificing the stability and performance of the resulting application.
+另一个不可避免的情况是你需要处理这样的专有协议，已确保和老的系统互通。这里将会在不牺牲应用性能和稳定性的前提下快速实现一个协议。
 
-## The Solution
+## 解决方案
 
-_[The Netty project](http://netty.io/)_ is an effort to provide an asynchronous event-driven network application framework and tooling for the rapid development of maintainable high-performance · high-scalability protocol servers and clients.
+_[The Netty project](http://netty.io/)_ 是一个异步事件驱动的网络应用程序框架，用于快速开发可维护的高性能，高可用的c/s通信协议。
 
-In other words, Netty is a NIO client server framework which enables quick and easy development of network applications such as protocol servers and clients. It greatly simplifies and streamlines network programming such as TCP and UDP socket server development.
+换句话说，Netty is a NIO client server framework which enables quick and easy development of network applications such as protocol servers and clients. It greatly simplifies and streamlines network programming such as TCP and UDP socket server development.
 
 'Quick and easy' does not mean that a resulting application will suffer from a maintainability or a performance issue. Netty has been designed carefully with the experiences earned from the implementation of a lot of protocols such as FTP, SMTP, HTTP, and various binary and text-based legacy protocols. As a result, Netty has succeeded to find a way to achieve ease of development, performance, stability, and flexibility without a compromise.
 
