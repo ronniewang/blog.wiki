@@ -4,7 +4,7 @@
 
 如今我们使用通用的应用或者类库与其他系统进行交流。比如，使用HTTP客户端类库获取web server的信息，或者通过web service进行远程调用。
 
-然而，通过协议不能满足所有场景。It is like we don't use a general purpose HTTP server to exchange huge files, e-mail messages, and near-realtime messages such as financial information and multiplayer game data. What's required is a highly optimized protocol implementation which is dedicated to a special purpose. For example, you might want to implement an HTTP server which is optimized for AJAX-based chat application, media streaming, or large file transfer. You could even want to design and implement a whole new protocol which is precisely tailored to your need.
+然而，通过协议不能满足所有场景。就像使用HTTP协议无法传送大文件，发送e-mail，还有类似财务信息，多人游戏数据等准实时消息。这都需要一个针对的定目标实现的高性能协议。例如，你可能想要实现一个HTTP服务器，它针对ajax聊天应用，流媒体或者大文件传输进行了优化。或者你可能想实现一个你需要的，全新的定制的协议。
 
 Another inevitable case is when you have to deal with a legacy proprietary protocol to ensure the interoperability with an old system. What matters in this case is how quickly we can implement that protocol while not sacrificing the stability and performance of the resulting application.
 
